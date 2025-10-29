@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: bioseq
+Version: 0.1.0
+Summary: Command-line toolkit for basic DNA sequence analysis tasks
+Author-email: YOUR NAME <you@example.com>
+License: MIT
+Keywords: bioinformatics,cli,dna
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Bio-Informatics
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: mypy>=1.10; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Dynamic: license-file
